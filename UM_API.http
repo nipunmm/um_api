@@ -1,0 +1,6 @@
+@UM_API_HostAddress = http://localhost:5090
+
+GET {{UM_API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
